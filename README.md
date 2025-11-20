@@ -31,4 +31,4 @@ If user changes his/her mind and decides not to proceed with the order, the user
 6) Order confirmation
 Once an order is placed, the page shows a clickable item (e.g., a web link), which user can click to confirm the order. The order will only make the car unavailable but will not go through until the user clicks the link. This confirmation will trigger an update on the order status from “pending” to “confirmed”.
 
-
+Demo video: https://youtu.be/V20vpxz7fpU
